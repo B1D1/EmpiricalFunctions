@@ -8,3 +8,4 @@
 .httr-oauth
 *.Rproj
 *.Rproj.user/
+.Rproj.user
