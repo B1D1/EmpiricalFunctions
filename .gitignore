@@ -1,0 +1,8 @@
+.Rhistory
+.Rdata
+.RData
+.Ruserdata
+*.csv
+*.rds
+.DS_Store
+.httr-oauth
