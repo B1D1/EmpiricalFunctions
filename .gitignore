@@ -6,3 +6,5 @@
 *.rds
 .DS_Store
 .httr-oauth
+*.Rproj
+*.Rproj.user/
