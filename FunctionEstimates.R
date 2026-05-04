@@ -216,7 +216,7 @@ estimates.NRR.per <-
   left_join(La.per) %>% 
   mutate(NRR = sum(La * ma),
          NRRa = rev(cumsum(rev(La * ma))),
-         MEA = sum((Age + 0.5) * La * ma), .by = c(Country,Year)) %>% 
+         MEA = sum((Age + 0.5) * La * ma/NRR), .by = c(Country,Year)) %>% 
   mutate(fa = (La * ma) / NRR,
          Sa = NRRa / NRR,
          ha = (La * ma) / NRRa, .by = c(Country,Year)) %>% 
@@ -348,7 +348,7 @@ estimates.NRR.coh <-
   filter(!is.na(La)) %>% 
   mutate(NRR = sum(La * ma),
          NRRa = rev(cumsum(rev(La * ma))),
-         MEA = sum((Age + 0.5) * La * ma), .by = c(Country,Cohort)) %>% 
+         MEA = sum((Age + 0.5) * La * ma/NRR), .by = c(Country,Cohort)) %>% 
   mutate(fa = (La * ma) / NRR,
          Sa = NRRa / NRR,
          ha = (La * ma) / NRRa, .by = c(Country,Cohort)) %>% 
